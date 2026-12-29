@@ -1,0 +1,22 @@
+spring:
+  ai:
+    openai:
+      api-key: ${DEEPSEEK_API_KEY}
+      base-url: https://api.deepseek.com
+      chat:
+        options:
+          model: deepseek-chat
+      embedding:
+        api-key: ${EMBEDDING_API_KEY}
+        base-url: ${EMBEDDING_BASE_URL:https://api.openai.com/v1}
+        embeddings-path: /embeddings
+        options:
+          model: ${EMBEDDING_MODEL:text-embedding-v3}
+    vectorstore:
+      qdrant:
+        host: 10.66.66.2
+        port: 6334
+        collection-name: board-game-rules
+        initialize-schema: true
+  config:
+    import: optional:file:./.env[.properties]

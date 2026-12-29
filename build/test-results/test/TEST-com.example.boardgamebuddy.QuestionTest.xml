@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.boardgamebuddy.QuestionTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-29T12:38:07.267Z" hostname="HMAI" time="0.2">
+  <properties/>
+  <testcase name="usesDefaultGameTitleWhenRequestOmitsIt()" classname="com.example.boardgamebuddy.QuestionTest" time="0.089"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

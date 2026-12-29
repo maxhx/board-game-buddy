@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.boardgamebuddy.SpringAiBoardGameServiceTests" tests="2" skipped="0" failures="1" errors="0" timestamp="2026-12-29T12:38:11.122Z" hostname="HMAI" time="12.445">
+  <properties/>
+  <testcase name="evaluateFactualAccuracy()" classname="com.example.boardgamebuddy.SpringAiBoardGameServiceTests" time="11.289">
+    <failure message="org.opentest4j.AssertionFailedError: The answer 'The context information provided does not mention how many victory points are needed to win in Catan. It only explains how to upgrade a village to a city and that a city is worth 2 victory points. Therefore, I can't answer your question based on the given context.' is not factually accurate for question 'In Catan, how many victory points do you need to win?'" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: The answer 'The context information provided does not mention how many victory points are needed to win in Catan. It only explains how to upgrade a village to a city and that a city is worth 2 victory points. Therefore, I can't answer your question based on the given context.' is not factually accurate for question 'In Catan, how many victory points do you need to win?'
+	at com.example.boardgamebuddy.SpringAiBoardGameServiceTests.evaluateFactualAccuracy(SpringAiBoardGameServiceTests.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+</failure>
+  </testcase>
+  <testcase name="evaluateRelevancy()" classname="com.example.boardgamebuddy.SpringAiBoardGameServiceTests" time="1.147"/>
+  <system-out><![CDATA[2026-12-29T20:38:11.125+08:00  INFO 21440 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.boardgamebuddy.SpringAiBoardGameServiceTests]: SpringAiBoardGameServiceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-29T20:38:11.127+08:00  INFO 21440 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.boardgamebuddy.SpringAiBoardGameApplication for test class com.example.boardgamebuddy.SpringAiBoardGameServiceTests
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
